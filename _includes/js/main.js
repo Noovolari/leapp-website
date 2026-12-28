@@ -440,7 +440,7 @@
                             }
                             if (level === 1)
                                 return '<h1>Changelog</h1>';
-                            else if (text.indexOf("Feat") > -1 | text.indexOf("Bug") > -1)
+                            else if (!/\d+\.\d+\.\d+/.test(raw))
                                 return '<h' + level + ' class="italic">' + version + '</h' + level + '>';
                             else {
                                 var context = "",
