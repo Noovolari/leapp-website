@@ -12,7 +12,9 @@
                             </div>
                             {{ feature.content }}
                         </div>
-                        <a class="link-to-feature {{site.data.features_detail.[page.features_detail_data].color}}" href="{{feature.cta_url}}"> {{feature.cta_text}} <i class="fa-solid fa-arrow-right"></i></a>
+                        {% if feature.cta_url %}
+                            <a class="link-to-feature {{site.data.features_detail.[page.features_detail_data].color}}" href="{{feature.cta_url}}"> {{feature.cta_text}} <i class="fa-solid fa-arrow-right"></i></a>
+                        {% endif %}
                     </div>
                 </div>
                 {% endfor %}
@@ -26,7 +28,9 @@
         </div>
     </div>
     <div class="features-cta">
-        <a href="{{site.data.herounit.[page.hero_data].secondary_cta_url}}" style="background:initial; color:#000200!important;" class="btn btn-link d-inline-block mt-2" target="_blank" >{{site.data.herounit.[page.hero_data].secondary_cta}}</a>
+        {% if site.data.herounit.[page.hero_data].secondary_cta %}
+            <a href="{{site.data.herounit.[page.hero_data].secondary_cta_url}}" style="background:initial; color:#000200!important;" class="btn btn-link d-inline-block mt-2" target="_blank" >{{site.data.herounit.[page.hero_data].secondary_cta}}</a>
+        {% endif %}
         <a href="{{site.data.herounit.[page.hero_data].primary_cta_url}}" class="btn btn-secondary d-inline-block mt-2" target="_blank" id="download-from-hero" onclick="leapp?.sendEvent('Download-From-Hero', this)">{{site.data.herounit.[page.hero_data].primary_cta}}</a>
     </div>
 </section>
