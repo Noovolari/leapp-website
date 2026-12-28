@@ -31,8 +31,3 @@ menu:
         subhref: "/download/browser-extension"
   - title: "Docs"
     href: "https://docs.leapp.cloud"
-
-cta:
-  - title: "Login to Leapp Team"
-    href: "https://app.leapp.cloud"
-    level: first

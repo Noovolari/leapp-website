@@ -20,7 +20,6 @@ navbar_title: Leapp
 # Navbar urls
 blog_url: 'https://blog.leapp.cloud'
 github_download_url: 'https://github.com/Noovolari/leapp/releases/latest'
-github_roadmap_url: 'https://roadmap.leapp.cloud/tabs/4-in-progress'
 github_url: 'https://github.com/Noovolari/leapp'
 get_started: 'https://docs.leapp.cloud/latest/installation/install-leapp/'
 latest: 'https://docs.leapp.cloud/latest'

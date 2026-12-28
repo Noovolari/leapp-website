@@ -11,11 +11,6 @@ topics:
     answer: "<p>Leapp is a cloud access management solution designed to streamline and secure your cloud environment.</p>
      <p>With Leapp, organizations can control who accesses what in their cloud setups, making it easier to comply with industry standards and regulations.</p>"
 
-  - question: "How do I get started?"
-    answer: "<p>To get started sign up on <a href='https://app.leapp.cloud'>app.leapp.cloud</a> and start your free trial. During the sign-up process, choose a password, name your team workspace and invite your team members.</p>
-     <p>Integrate with your cloud environments following the on-screen instructions in the Integrations section to start collaborating on access.
-    </p>"
-
   - question: "Is there a trial period?"
     answer: "
     <p>Yes, there is a 14-day trial period during which you can access all features available.</p>
