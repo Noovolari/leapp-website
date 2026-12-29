@@ -6,7 +6,7 @@ topics:
   - question: "How to find installed plugins on my machine?"
     answer: "Open the option panel in Leapp Desktop App and go to the Plugin tab, click the folder icon in the top right corner of the tab, just under the search input."
   - question: "How to install a plugin?"
-    answer: "Click one of the cards, the system will ask to open the file with Leapp, click 'yes' and wait for the installation to finish. You can also insert the plugin name in Leapp Desktop App in the Plugin tab."
+    answer: "Click one of the cards, the system will ask to open the file with Leapp, click 'yes'. Since version 0.26.2, Leapp shows the npm details of the plugin (publisher, versions, repository, weekly downloads) and asks you to confirm before it installs anything. Install only plugins you trust: a plugin runs with the same rights as Leapp. You can also insert the plugin name in Leapp Desktop App in the Plugin tab."
 
   - question: "How to uninstall a plugin?"
     answer: "Simply remove the folder of the plugin you want to delete; see 'How to find installed plugins on my machine' to open the plugins folder."
