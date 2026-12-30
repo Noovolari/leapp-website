@@ -419,6 +419,7 @@
             $.ajax({
                 type: "GET",
                 url: _self.elements.cfDistribution + "/CHANGELOG.md",
+                cache: false,
                 success: function (response) {
                     var rawVersion = "0.0.0";
                     var index = 1;
